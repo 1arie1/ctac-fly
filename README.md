@@ -8,11 +8,11 @@ agent fall back to ad-hoc `grep` on raw `.tac` files.
 ## Install
 
 ```
-/plugin marketplace add <git-url-for-this-repo>
+/plugin marketplace add https://github.com/1arie1/ctac-fly.git
 /plugin install ctac-fly@ctac-fly
 ```
 
-Until the repo is published, install from a local clone:
+To install from a local clone instead (development / offline):
 
 ```
 /plugin marketplace add /path/to/ctac-fly
