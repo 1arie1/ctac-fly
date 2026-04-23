@@ -1,0 +1,7 @@
+{
+  "name": "ctac-fly",
+  "description": "Drive ctac to inspect, compare, transform, and verify Certora TAC.",
+  "author": {
+    "name": "Certora"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ctac-fly",
+  "description": "Claude skill for driving ctac on Certora TAC dumps.",
+  "owner": {
+    "name": "Certora"
+  },
+  "plugins": [
+    {
+      "name": "ctac-fly",
+      "description": "Route TAC-investigation intent to the right ctac command.",
+      "source": ".",
+      "category": "development"
+    }
+  ]
+}
