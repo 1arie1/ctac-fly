@@ -9,7 +9,7 @@
     {
       "name": "ctac-fly",
       "description": "Route TAC-investigation intent to the right ctac command.",
-      "source": ".",
+      "source": "./plugins/ctac-fly",
       "category": "development"
     }
   ]
